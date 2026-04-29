@@ -1,0 +1,103 @@
+body{
+    margin:0;
+    font-family:'Playfair Display', serif;
+    background:#f5e6da;
+}
+
+/* PAGE */
+.page{
+    display:none;
+    min-height:100vh;
+    padding:40px;
+    position:relative;
+}
+.page.active{
+    display:block;
+}
+
+/* COVER */
+#p1{
+    background:url('assets/paris.jpg') center/cover;
+    color:white;
+}
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.3);
+}
+.center{
+    position:relative;
+    text-align:center;
+    margin-top:20%;
+}
+
+/* FONT */
+h1,h2{
+    font-family:'Great Vibes', cursive;
+}
+
+/* BUTTON */
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:#fff;
+    cursor:pointer;
+    margin:10px;
+}
+
+/* PAPER */
+.paper{
+    background:url('assets/paper.png');
+    background-size:cover;
+    padding:40px;
+    border-radius:15px;
+    max-width:600px;
+    margin:auto;
+}
+.small{
+    max-width:400px;
+}
+
+/* LETTER */
+.letter{
+    line-height:1.8;
+}
+
+/* GALLERY */
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+.photo{
+    background:white;
+    padding:5px;
+    margin:10px;
+    border-radius:10px;
+    transform:rotate(-2deg);
+}
+.photo img{
+    width:120px;
+}
+
+/* NAV */
+.nav{
+    margin-top:20px;
+}
+
+/* DECOR */
+.decor{
+    position:absolute;
+}
+.flower{
+    width:100px;
+}
+.tl{top:10px;left:10px;}
+.tr{top:10px;right:10px;}
+.br{bottom:10px;right:10px;}
+.statue{
+    width:120px;
+    bottom:10px;
+    right:10px;
+}

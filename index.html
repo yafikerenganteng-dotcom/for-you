@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Kamu ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- AUDIO -->
+<audio id="musik" loop>
+    <source src="musik.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ================= SLICE 1 ================= -->
+<section class="page active" id="p1">
+    <div class="overlay"></div>
+
+    <div class="content center">
+        <h1>Untuk Kamu 💐</h1>
+        <p>Klik untuk membuka sesuatu yang aku buat…</p>
+        <button onclick="go(2)">Buka</button>
+    </div>
+
+    <!-- dekor -->
+    <img src="assets/flower.png" class="decor flower tl">
+    <img src="assets/flower.png" class="decor flower br">
+</section>
+
+
+<!-- ================= SLICE 2 (SURAT) ================= -->
+<section class="page" id="p2">
+
+    <div class="paper">
+
+        <h2>Selamat Ulang Tahun 🎉</h2>
+
+        <p class="letter">
+Hai kamu ❤️
+
+Di hari spesial ini,
+aku cuma mau bilang terima kasih.
+
+Terima kasih sudah pernah hadir,
+dan membuat banyak hal terasa berarti.
+
+Mungkin sekarang kita tidak berjalan di jalan yang sama,
+tapi aku tetap berharap kamu bahagia.
+
+Jaga diri kamu baik-baik ya.
+        </p>
+
+        <div class="nav">
+            <button onclick="go(1)">Kembali</button>
+            <button onclick="go(3)">Lanjut</button>
+        </div>
+
+    </div>
+
+    <!-- dekor -->
+    <img src="assets/statue.png" class="decor statue">
+    <img src="assets/flower.png" class="decor flower tr">
+
+</section>
+
+
+<!-- ================= SLICE 3 (KENANGAN) ================= -->
+<section class="page" id="p3">
+
+    <h2>Kenangan Kita 💖</h2>
+
+    <div class="gallery">
+
+        <div class="photo"><img src="photos/1.jpg"></div>
+        <div class="photo"><img src="photos/2.jpg"></div>
+        <div class="photo"><img src="photos/3.jpg"></div>
+        <div class="photo"><img src="photos/4.jpg"></div>
+        <div class="photo"><img src="photos/5.jpg"></div>
+        <div class="photo"><img src="photos/6.jpg"></div>
+
+    </div>
+
+    <div class="nav">
+        <button onclick="go(2)">Kembali</button>
+        <button onclick="go(4)">Lanjut</button>
+    </div>
+
+</section>
+
+
+<!-- ================= SLICE 4 (PENUTUP) ================= -->
+<section class="page" id="p4">
+
+    <div class="paper small">
+
+        <h2>Terima Kasih 💌</h2>
+
+        <p>
+Semua kenangan ini akan selalu aku simpan.
+
+Terima kasih sudah pernah menjadi bagian dari hidupku.
+        </p>
+
+        <button onclick="go(3)">Kembali</button>
+
+    </div>
+
+</section>
+
+
+<script>
+function go(n){
+    document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+    document.getElementById("p"+n).classList.add("active");
+
+    document.getElementById("musik").play();
+}
+</script>
+
+</body>
+</html>
